@@ -1,0 +1,34 @@
+{
+  "name": "oxlint-plugins",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "prepare": "tsc -p tsconfig.build.json",
+    "lint": "pnpm lint:oxlint && pnpm lint:prettier && pnpm lint:tsc && pnpm lint:knip && pnpm lint:test",
+    "lint:oxlint": "oxlint --deny-warnings",
+    "lint:prettier": "prettier --check .",
+    "lint:tsc": "tsc --noEmit",
+    "lint:knip": "knip",
+    "lint:test": "vitest run",
+    "fix": "pnpm fix:oxlint && pnpm fix:prettier && pnpm lint:tsc && pnpm fix:knip && pnpm lint:test",
+    "fix:oxlint": "oxlint --deny-warnings --fix",
+    "fix:prettier": "prettier --write .",
+    "fix:knip": "knip --fix --fix-type exports,types"
+  },
+  "peerDependencies": {
+    "oxlint": "^1.96.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "knip": "^6.51.0",
+    "oxlint": "^1.96.0",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
