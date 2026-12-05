@@ -1,5 +1,4 @@
 {
   "$schema": "./node_modules/knip/schema.json",
-  "project": ["src/**/*.{js,ts}"],
-  "ignore": ["dist/**"]
+  "project": ["src/**/*.ts"]
 }
