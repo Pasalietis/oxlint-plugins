@@ -14,5 +14,6 @@
       }
     ],
     "pasalietis/truthy-length": "error"
-  }
+  },
+  "ignorePatterns": ["dist"]
 }

@@ -4,13 +4,6 @@
 pnpm add -D github:Pasalietis/oxlint-plugins
 ```
 
-It builds on install (`prepare`), so allow that in `pnpm-workspace.yaml`:
-
-```yaml
-allowBuilds:
-  oxlint-plugins: true
-```
-
 `.oxlintrc.json`:
 
 ```json
