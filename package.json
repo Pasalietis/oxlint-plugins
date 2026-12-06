@@ -9,17 +9,17 @@
   ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
-    "lint": "pnpm lint:oxlint && pnpm lint:prettier && pnpm lint:tsc && pnpm lint:knip && pnpm lint:test && pnpm lint:dist",
-    "lint:oxlint": "oxlint --deny-warnings",
-    "lint:prettier": "prettier --check .",
-    "lint:tsc": "tsc --noEmit",
-    "lint:knip": "knip",
-    "lint:test": "vitest run",
-    "fix": "pnpm fix:oxlint && pnpm fix:prettier && pnpm lint:tsc && pnpm fix:knip && pnpm lint:test && pnpm build",
+    "check": "pnpm check:oxlint && pnpm check:prettier && pnpm check:tsc && pnpm check:knip && pnpm check:test && pnpm check:dist",
+    "check:oxlint": "oxlint --deny-warnings",
+    "check:prettier": "prettier --check .",
+    "check:tsc": "tsc --noEmit",
+    "check:knip": "knip",
+    "check:test": "vitest run",
+    "fix": "pnpm fix:oxlint && pnpm fix:prettier && pnpm check:tsc && pnpm fix:knip && pnpm check:test && pnpm build",
     "fix:oxlint": "oxlint --deny-warnings --fix",
     "fix:prettier": "prettier --write .",
     "fix:knip": "knip --fix --fix-type exports,types",
-    "lint:dist": "pnpm build && git diff --exit-code dist"
+    "check:dist": "pnpm build && git diff --exit-code dist"
   },
   "peerDependencies": {
     "oxlint": "^1.96.0"

@@ -4,7 +4,7 @@ Custom oxlint JS plugin (`pasalietis`), used by the other repos through `jsPlugi
 
 ## Build
 
-- Rules are TypeScript (`src/<rule>.ts`). `dist` is built (`pnpm build`) and committed: Node does not strip types inside `node_modules`, and pnpm blocks build scripts of git dependencies. `pnpm fix` rebuilds it, `pnpm lint` fails when it is stale.
+- Rules are TypeScript (`src/<rule>.ts`). `dist` is built (`pnpm build`) and committed: Node does not strip types inside `node_modules`, and pnpm blocks build scripts of git dependencies. `pnpm fix` rebuilds it, `pnpm check` fails when it is stale.
 
 ## Tests
 
